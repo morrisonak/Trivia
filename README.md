@@ -16,6 +16,9 @@ A real-time multiplayer trivia game where players compete head-to-head with time
 - **Resilient games**: game state survives server restarts and deploys, and dropped connections reconnect
 - **Mobile-friendly**: touch-optimized layouts, and animations respect the "reduce motion" setting
 
+> **Local checks**
+> Run `npm run build`, `npm run typecheck`, and `npm test` without starting the remote development server. The default `npm run dev` connects to production D1, so seeding through localhost can change live data.
+
 ## How It Works
 
 1. **Host creates a game**: chooses the player limit (4 to 16) and number of questions
@@ -45,7 +48,7 @@ A real-time multiplayer trivia game where players compete head-to-head with time
 ### Installation
 
 ```bash
-npm install
+npm ci
 ```
 
 ### Database Setup
